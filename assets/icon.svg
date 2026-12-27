@@ -1,8 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-    <path d="M4 21l11 12v19H7zM60 21L49 33v19h8z" fill="#ffb21f"/><path d="M4 21l11 12v8zM60 21L49 33v8z" fill="#ffd36b"/>
-    <path d="M32 4l10 13 7 16v19H15V33l7-16z" fill="#14212c"/><path d="M42 17l7 16v19l-8-14-9-18z" fill="#fff" opacity=".13"/>
-    <path d="M32 24l9 14 2 14H21l2-14z" fill="#fff"/><path d="M32 24l9 14 2 14H32z" fill="#cfe6f2"/>
-    <path d="M32 4l8 10.500L32 20l-8-5.500z" fill="#ff7a4d"/><path d="M32 4l8 10.500L32 20z" fill="#e65f35"/>
-    <path d="M24.5 19.500l2 2.5-2 2.5-2-2.500zM39.5 19.500l2 2.5-2 2.5-2-2.500z" fill="#fff"/>
-    <path d="M7 55h50l-2 6H9z" fill="#ffb21f"/><path d="M32 55h25l-2 6H32z" fill="#e8981a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="35 -1 700 700">
+  <title>klabyshen</title>
+  <clipPath id="k"><path d="M0 98H770V600H0z"/></clipPath>
+  <rect x="35" y="-1" width="700" height="700" rx="140" fill="#ffc000"/>
+  <path clip-path="url(#k)" fill="none" stroke="#000" stroke-width="46" stroke-linejoin="bevel" d="M138 60L132 640M212 60L206 412L420 60M526 60L182 640M262 505L372 361H468L508 401V541L544 577H596L646 440"/>
 </svg>
