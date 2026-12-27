@@ -1,9 +1,209 @@
 <!DOCTYPE html>
-<html>
+<html lang="tr">
 <head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>klabyshen: tarayıcı oyunları</title>
+<meta name="description" content="klabyshen'in tarayıcıda oynanan oyunları: EmperorPenguinPlay ve GoblinN.">
+<meta property="og:title" content="klabyshen: tarayıcı oyunları">
+<meta property="og:description" content="EmperorPenguinPlay ve GoblinN: indirmeden, tarayıcıda oynayın.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://klabyshen.github.io/">
+<meta property="og:image" content="https://klabyshen.github.io/assets/preview.png">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<p>test page</p>
-<a href="https://klabyshen.github.io/goblinn/">GoblinN</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="penguin" viewBox="-6 -8 70 108">
+    <path d="M26 93h20l4 5H24z" fill="#ff7a4d"/>
+    <path d="M22 14l16 4 12 24 4 20-4 20-8 12H14L3 98l5-18 2-24 6-20z" fill="#14212c"/>
+    <path d="M38 22l12 20 4 20-4 20-8 12H27l-5-22 2-24 6-20z" fill="#fff"/><path d="M50 42l4 20-4 20-8 12 2-30z" fill="#cfe6f2"/>
+    <path d="M30 24l8.5-2L33 44z" fill="#ffd36b"/>
+    <path d="M18 32l10 10 4 20-6 17-7-14-4-17z" fill="#14212c"/><path d="M18 32l10 10-4 20z" fill="#fff" opacity=".16"/>
+    <g class="head">
+      <path d="M21 9l10-6 8.5 4 14 10.5-12 2-3 5L30 29l-9-5z" fill="#14212c"/><path d="M31 3l8.5 4-7.5 8z" fill="#fff" opacity=".16"/>
+      <path d="M23 13l7 7 9 4-9.5 5-6.5-5z" fill="#ffb21f"/><path d="M41.5 16.500l12 1-12 2z" fill="#ff7a4d"/>
+      <path d="M35 9l2.2 1.900L35 12.800l-2-1.900z" fill="#fff"/>
+    </g>
+  </symbol>
+</svg>
+
+<header>
+  <h1>klabyshen</h1>
+  <p data-en="Pick a world and play in your browser.">Bir dünya seçin, tarayıcıda oynayın.</p>
+  <a href="https://github.com/klabyshen">GitHub</a>
+  <div class="lang" role="group" aria-label="Dil / Language">
+    <button type="button" data-lang="tr" lang="tr" aria-label="Türkçe">TR</button>
+    <button type="button" data-lang="en" lang="en" aria-label="English">EN</button>
+  </div>
+</header>
+
+<main>
+  <!-- Yeni oyun eklemek için bir <article class="world"> daha koymak yeterli. -->
+  <article class="world ice">
+    <svg class="scene" viewBox="-215 -48 430 304" aria-hidden="true">
+<path d="M-198,108L0,216V232L-198,124z" fill="#8fbdd6"/><path d="M0,216L198,108V124L0,232z" fill="#6fa3c0"/>
+<path d="M0,0L33,18L0,36L-33,18z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M33,18L66,36L33,54L0,36z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M66,36L99,54L66,72L33,54z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M99,54L132,72L99,90L66,72z" fill="#82b1f1" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M132,72L165,90L132,108L99,90z" fill="#82b1f1" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M165,90L198,108L165,126L132,108z" fill="#82b1f1" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-33,18L0,36L-33,54L-66,36z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M0,36L33,54L0,72L-33,54z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M33,54L66,72L33,90L0,72z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M66,72L99,90L66,108L33,90z" fill="#82b1f1" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M99,90L132,108L99,126L66,108z" fill="#f8ac66" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M132,108L165,126L132,144L99,126z" fill="#f8ac66" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-66,36L-33,54L-66,72L-99,54z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-33,54L0,72L-33,90L-66,72z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M0,72L33,90L0,108L-33,90z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M33,90L66,108L33,126L0,108z" fill="#f8b4da" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M66,108L99,126L66,144L33,126z" fill="#b498ea" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M99,126L132,144L99,162L66,144z" fill="#f8ac66" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-99,54L-66,72L-99,90L-132,72z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-66,72L-33,90L-66,108L-99,90z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-33,90L0,108L-33,126L-66,108z" fill="#8ccf95" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M0,108L33,126L0,144L-33,126z" fill="#f8b4da" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M33,126L66,144L33,162L0,144z" fill="#b498ea" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M66,144L99,162L66,180L33,162z" fill="#f8ac66" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-132,72L-99,90L-132,108L-165,90z" fill="#f6e272" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-99,90L-66,108L-99,126L-132,108z" fill="#f6e272" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-66,108L-33,126L-66,144L-99,126z" fill="#f6e272" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-33,126L0,144L-33,162L-66,144z" fill="#f8b4da" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M0,144L33,162L0,180L-33,162z" fill="#b498ea" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M33,162L66,180L33,198L0,180z" fill="#b498ea" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-165,90L-132,108L-165,126L-198,108z" fill="#f6e272" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-132,108L-99,126L-132,144L-165,126z" fill="#f8b4da" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-99,126L-66,144L-99,162L-132,144z" fill="#f8b4da" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-66,144L-33,162L-66,180L-99,162z" fill="#f8b4da" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M-33,162L0,180L-33,198L-66,180z" fill="#f8b4da" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M0,180L33,198L0,216L-33,198z" fill="#b498ea" stroke="#14212c" stroke-opacity=".18"/>
+<path d="M99,54L66,72M99,90L132,108M132,108L165,126M66,72L33,90M99,90L66,108M33,90L66,108M66,108L99,126M33,90L0,108M66,108L33,126M99,126L66,144M-132,72L-99,90M-99,90L-66,108M0,108L-33,126M-66,108L-33,126M33,126L0,144M66,144L33,162M33,162L66,180M-132,108L-99,126M-33,126L-66,144M-99,126L-66,144M0,144L-33,162M-33,162L0,180M-132,108L-165,126M0,180L-33,198M0,0L198,108L0,216L-198,108z" fill="none" stroke="#14212c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="99" cy="74" rx="17" ry="7" fill="#14212c" opacity=".22"/><use class="hop" style="--i:0;--look:0deg" href="#penguin" x="76" y="10" width="44" height="68"/>
+<ellipse cx="-33" cy="74" rx="17" ry="7" fill="#14212c" opacity=".22"/><use class="hop" style="--i:1;--look:-26deg" href="#penguin" x="-56" y="10" width="44" height="68"/>
+<ellipse cx="-132" cy="92" rx="17" ry="7" fill="#14212c" opacity=".22"/><use class="hop" style="--i:2;--look:14deg" href="#penguin" x="-155" y="28" width="44" height="68"/>
+<ellipse cx="132" cy="128" rx="17" ry="7" fill="#14212c" opacity=".22"/><use class="hop" style="--i:3;--look:0deg" href="#penguin" x="109" y="64" width="44" height="68"/>
+<ellipse cx="33" cy="146" rx="17" ry="7" fill="#14212c" opacity=".22"/><use class="hop" style="--i:4;--look:-34deg" href="#penguin" x="10" y="82" width="44" height="68"/>
+<ellipse cx="-99" cy="146" rx="17" ry="7" fill="#14212c" opacity=".22"/><use class="hop" style="--i:5;--look:8deg" href="#penguin" x="-122" y="82" width="44" height="68"/>
+    </svg>
+    <div class="text">
+      <h2>EmperorPenguinPlay</h2>
+      <p data-en="Give every row, column and coloured patch of ice one emperor penguin. No two of them may touch.">Her satıra, sütuna ve renkli buz bölgesine bir imparator penguen yerleştirin. Hiçbiri diğerine değmesin.</p>
+      <p class="facts" data-en="Logic puzzle with three difficulty levels, in English and Turkish">Üç zorluk seviyeli mantık bulmacası, Türkçe ve İngilizce</p>
+      <div class="links">
+        <a class="play" href="https://klabyshen.github.io/EmperorPenguinPlay/" data-en="Play EmperorPenguinPlay">EmperorPenguinPlay’i oyna</a>
+        <a class="code" href="https://github.com/klabyshen/EmperorPenguinPlay" data-en="Source code">Kaynak kodu</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="world town">
+    <svg class="scene" viewBox="-215 -48 430 304" aria-hidden="true">
+<path d="M-198 108L0 216V240L-198 132z" fill="#5d3b2a"/><path d="M0 216L198 108V132L0 240z" fill="#47291e"/>
+<path d="M0 0L198 108L0 216L-198 108z" fill="#6f9e4c"/><path d="M-198 108L0 216L198 108v5L0 221L-198 113z" fill="#4f7a37"/>
+<path d="M-4 62C-22 96 14 118-6 150C-14 168-26 180-34 197L-4 213C6 196 14 178 16 160C22 124-6 104 14 66z" fill="#d9b27c"/>
+<g transform="translate(-78 82) scale(.95)"><path d="M-30 0L0 16V-12L-30-28z" fill="#d8c3a5"/><path d="M0 16L30 0V-28L0-12z" fill="#b79b7b"/><path d="M-36-26L0-7V-46z" fill="#a8483c"/><path d="M36-26L0-7V-46z" fill="#853329"/><path d="M-21-12l9 5v-10l-9-5z" fill="#ffd87a"/><path d="M9 11l9-5v-15l-9 5z" fill="#4a2f22"/></g>
+<g transform="translate(76 80) scale(.95)"><path d="M-30 0L0 16V-12L-30-28z" fill="#d8c3a5"/><path d="M0 16L30 0V-28L0-12z" fill="#b79b7b"/><path d="M-36-26L0-7V-46z" fill="#3f6f7d"/><path d="M36-26L0-7V-46z" fill="#2f5562"/><path d="M-21-12l9 5v-10l-9-5z" fill="#ffd87a"/><path d="M9 11l9-5v-15l-9 5z" fill="#4a2f22"/></g>
+<g transform="translate(0 58) scale(1.2)"><path d="M-30 0L0 16V-12L-30-28z" fill="#e6d3b5"/><path d="M0 16L30 0V-28L0-12z" fill="#c2a685"/><path d="M-36-26L0-7V-46z" fill="#b65a3a"/><path d="M36-26L0-7V-46z" fill="#8f412a"/><path d="M-21-12l9 5v-10l-9-5z" fill="#ffd87a"/><path d="M9 11l9-5v-15l-9 5z" fill="#4a2f22"/></g>
+<g transform="translate(-39 77)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-109 78)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(83 79)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-59 81)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(-77 81)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(126 83)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ef6c62"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-123 83)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(52 84)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-51 94)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(-72 94)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(38 94)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(79 94)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-149 95)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-93 95)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(151 95)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ef6c62"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(119 98)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-39 98)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(64 99)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-117 99)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ef6c62"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(100 100)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(-59 102)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-176 105)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(83 106)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(116 108)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(22 109)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(-71 110)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(-40 110)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(141 111)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-54 111)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-113 115)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(58 115)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(90 119)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(123 127)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(141 129)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-45 133)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-100 135)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ef6c62"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-121 136)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ef6c62"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(20 139)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-46 143)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-32 144)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-57 148)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-40 156)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-65 168)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#f48fb1"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(-51 177)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffffff"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<g transform="translate(21 196)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ffd54f"/><circle cy="-9" r="1.5" fill="#e08a1e"/></g>
+<g transform="translate(5 204)"><path d="M0 0v-7" stroke="#2f5a2c" stroke-width="1.6"/><circle cy="-9" r="4" fill="#ce93d8"/><circle cy="-9" r="1.5" fill="#ffc107"/></g>
+<ellipse cx="-66" cy="168" rx="13" ry="5" fill="#2c4a22" opacity=".6"/>
+<g transform="translate(-66 168) rotate(9)"><path d="M-4 0L-4-42H4L4 0L0 4z" fill="#dfe7ec"/><path d="M0 4V-42H4V0z" fill="#aab8c2"/><rect x="-13" y="-47" width="26" height="6" rx="2" fill="#e0a030"/><rect x="-3" y="-62" width="6" height="16" fill="#6b3d25"/><circle cy="-64" r="5" fill="#e0a030"/></g>
+<ellipse cx="62" cy="170" rx="30" ry="10" fill="#2c4a22" opacity=".55"/>
+<g class="goblin"><g transform="translate(10 72)">
+  <path class="club" d="M78 62L92 20C95 10 110 13 108 24L88 66z" fill="#8a5a35" stroke="#4a2c18" stroke-width="2"/>
+  <path d="M40 78h9v18H37zM57 78h9l3 18H57z" fill="#6f9a3c"/>
+  <path d="M33 54h38l5 30H29z" fill="#7a4a2b"/><path d="M31 72h43l1 6H30z" fill="#3f2516"/>
+  <path d="M35 56L20 74l7 6 13-12zM69 56l12 6 9 -4-3 11-9 3-13-5z" fill="#86b84c"/>
+  <path d="M32 34L0 22L30 48zM72 34L104 22L74 48z" fill="#86b84c"/><path d="M29 37L10 28L29 44zM75 37L94 28L75 44z" fill="#c77f6a"/>
+  <path d="M52 12C36 12 28 24 28 37C28 52 40 60 52 60S76 52 76 37C76 24 68 12 52 12z" fill="#95c859"/>
+  <ellipse cx="42" cy="34" rx="7" ry="6" fill="#ffe15a"/><ellipse cx="62" cy="34" rx="7" ry="6" fill="#ffe15a"/>
+  <ellipse cx="43.5" cy="35" rx="2" ry="4" fill="#22180f"/><ellipse cx="60.5" cy="35" rx="2" ry="4" fill="#22180f"/>
+  <path d="M33 25l15 5M71 25l-15 5" stroke="#3d5a1e" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M52 35l5 10h-9z" fill="#76a742"/>
+  <path d="M40 49q12 7 24 0" fill="none" stroke="#2f4416" stroke-width="2.5" stroke-linecap="round"/><path d="M43 50.500l2-6 3 7.500zM61 50.500l-2-6-3 7.500z" fill="#fff"/>
+</g></g>
+    </svg>
+    <div class="text">
+      <h2>GoblinN</h2>
+      <p data-en="Goblins threaten Hilari Hortus, a small town known for its gardens. Read their moves each turn, then choose to attack or defend.">Çiçek bahçeleriyle ünlü Hilari Hortus kasabası goblin tehdidi altında. Her tur hareketlerini izleyin, saldırıya ya da savunmaya karar verin.</p>
+      <p class="facts" data-en="Turn-based text adventure, in Turkish">Sıra tabanlı metin oyunu, Türkçe</p>
+      <div class="links">
+        <a class="play" href="https://klabyshen.github.io/goblinn/" data-en="Play GoblinN">GoblinN’i oyna</a>
+        <a class="code" href="https://github.com/klabyshen/klabyshen.github.io/tree/main/goblinn" data-en="Source code">Kaynak kodu</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<script>
+// Türkçe metin HTML'nin kendisidir; İngilizcesi data-en içinde durur.
+(function () {
+  var KEY = 'klabyshen.home.lang', nodes = document.querySelectorAll('[data-en]');
+  var titles = { tr: document.title, en: 'klabyshen: browser games' };
+  nodes.forEach(function (el) { el.dataset.tr = el.textContent; });
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.title = titles[lang];
+    nodes.forEach(function (el) { el.textContent = el.dataset[lang]; });
+    document.querySelectorAll('[data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.lang === lang); });
+  }
+  var saved = null;
+  try { saved = localStorage.getItem(KEY); } catch (e) {}
+  setLang(saved === 'tr' || saved === 'en' ? saved : /^tr\b/i.test(navigator.language) ? 'tr' : 'en');
+  document.querySelector('.lang').addEventListener('click', function (e) {
+    var lang = e.target.dataset.lang;
+    if (!lang) return;
+    setLang(lang);
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+  });
+})();
+</script>
 </body>
 </html>
